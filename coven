@@ -1,0 +1,113 @@
+using System;
+using coven;
+
+namespace Coven
+{
+    class MainMenus
+    {
+        static void ShowMainMenu()
+        {
+            //display main menu scene
+            Console.WriteLine("main menu displaying")
+        }
+
+        static void ShowCharacterSelect()
+        {
+            //display character select scene
+            Console.WriteLine("character select menu displaying" /n);
+            Console.WriteLine(Character.characterNameList);
+            Console.WriteLine("Create New Character?");
+            string makeNewchar = Console.ReadLine();
+            if (makeNewChar == "yes" || "y" || "Yes")
+            {
+                switch Character.characterNameList.IndexOf("")
+                {
+                    case (0):
+                        Character slot1 = new Character();
+                        slot1.CreateCharacter();
+                        break;
+                    case (1):
+                        Character slot2 = new Character();
+                        slot2.CreateCharacter();
+                        break;
+                    case (2):
+                        Character slot3 = new Character();
+                        slot3.CreateCharacter();
+                        break;
+                    case (3):
+                        Character slot4 = new Character();
+                        slot4.CreateCharacter();
+                        break;
+                    case (4):
+                        Character slot 5 = new Character();
+                        slot4.CreateCharacter();
+                        break;
+                }
+
+            }
+            Console.WriteLine("Pick your character: ");
+            string characterName = Console.ReadLine()
+            selectCharacter(characterName)
+        }
+        static int SelectCharacter(string characterName)
+        {
+            int characterPick = Character.characterNameList.IndexOf($"characterName");
+            return ()
+        }
+        static void Main(string[] args)
+        {
+            bool startGame = false;
+
+
+            do
+            {
+                ShowMainMenu();
+            } while (!startGame);
+
+            Console.WriteLine("Are you ready to start? (yes or no)")
+            string startGameQ = Console.ReadLine()
+
+            if (stringGameQ == "yes" || "y" || "Yes")
+            {
+                startGame = true;
+            } else {
+                startGame = false;
+            }
+
+            if (startGame = true) 
+            {
+                ShowCharacterSelect();
+            }
+
+
+
+        }
+    }
+    class Character
+    {
+        public int characterId;
+        public string characterName;
+        public string[8] characterNameList = {""}
+        public int[] characterIdList = {""}
+        static void CreateCharacter()
+        {
+            Console.WriteLine("Name your character":)
+            this.string characterName = Console.ReadLine();
+            this.int slot = characterNameList.IndexOf("");
+            characterNameList[slot] = characterName;
+            this.characterIdSlot = CharacterIdList.IndexOf("") - 1;
+            this.characterId = characterIdList[characterIdSlot] + 1;
+            
+            int[] characterIdList = new int[characterIdList.Length + 2];
+
+            // Copy existing elements to the new array
+            for (int i = 0; i < characterIdList.Length; i++)
+            {
+                characterIdList[i] = characterIdList[i];
+            }
+
+            // Add the new item at the end
+            characterIdList[characterIdList.Length - 1] = characterId;
+    }
+}
+}
